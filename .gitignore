@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.local
+.firebase/firestore-debug.log
+# Firebase generated files
+.firebase/
+firestore-debug.log
+
+# Environment files
+.env
+.env.local

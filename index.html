@@ -1,0 +1,11 @@
+
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Overview · HisaabKitab</title><link rel="icon" href="/assets/icons/logo.svg"><link rel="stylesheet" href="css/style.css"></head><body data-page="index"><main id="main">
+<div class="ph"><div><h2>Overview</h2><p>Your money at a glance</p></div><button class="btn" data-add>Add transaction</button></div>
+<div class="stats" id="stats"></div>
+<div class="g2"><div class="card"><div class="ch-h"><h3>Income vs expenses</h3><select id="mf" aria-label="Month" style="width:auto"></select></div><div class="ch"><canvas id="bar"></canvas></div></div>
+<div class="card"><div class="ch-h"><h3>Spending by category</h3></div><p class="mutd" id="dt" style="margin:-8px 0 8px"></p><div class="ch" style="height:240px"><canvas id="don"></canvas></div></div></div>
+<div class="card mt"><div class="ch-h"><h3>Recent transactions</h3><a class="lnk" href="transactions.html">View all</a></div><div class="tw"><table><thead><tr><th>Transaction</th><th class="hm">Category</th><th class="hm">Date</th><th class="hm">Payment</th><th class="hm">Type</th><th class="amt">Amount</th></tr></thead><tbody id="rows"></tbody></table></div></div>
+<div class="card mt"><div class="ch-h"><h3>Budget overview</h3><a class="lnk" href="budgets.html">Manage budgets</a></div><div class="bgrid" id="bg"></div></div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script type="module" src="js/app.js"></script><script type="module" src="js/dashboard.js"></script></body></html>

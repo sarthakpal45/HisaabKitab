@@ -1,0 +1,13 @@
+
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sign in · HisaabKitab</title><link rel="icon" href="/assets/icons/logo.svg"><link rel="stylesheet" href="css/style.css"></head>
+<body style="display:grid;place-items:center;min-height:100vh;padding:16px"><div class="card" style="width:100%;max-width:400px">
+<div class="brand" style="padding:0 0 16px"><img src="/assets/icons/logo.svg" width="28" height="28" alt="">HisaabKitab</div>
+<h2 id="ttl"></h2><p class="mutd" id="sub" style="margin-top:2px"></p>
+<form id="f" class="fg" novalidate style="max-width:none">
+<label id="ln">Full name<input name="name" autocomplete="name" maxlength="50"></label>
+<label>Email<input name="email" type="email" autocomplete="email"></label>
+<label id="lp">Password<input name="pw" type="password" autocomplete="current-password"></label>
+<label id="lc">Confirm password<input name="pw2" type="password" autocomplete="new-password"></label>
+<p class="err" id="err" role="alert"></p><p class="mutd" id="ok" style="color:var(--inc)" role="status"></p>
+<button class="btn" id="go"></button></form>
+<p class="mutd" style="margin-top:16px" id="links"></p></div><script type="module" src="js/login.js"></script></body></html>
