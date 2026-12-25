@@ -6,6 +6,12 @@ HisaabKitab is a web-based finance tracker built to make everyday money manageme
 
 🔗 **Live Demo:** https://spendwise-55d25.web.app
 
+## 📸 Application Preview
+<img width="1886" height="900" alt="Screenshot 2026-12-25 203528" src="https://github.com/user-attachments/assets/4a83c48b-3703-4f31-aab5-64748860f7da" />
+
+<img width="1878" height="895" alt="image" src="https://github.com/user-attachments/assets/425fed48-d628-4b05-aa4d-428a086c1325" />
+<img width="1902" height="887" alt="image" src="https://github.com/user-attachments/assets/2cd44832-345f-415c-a4e8-cb4e014058d4" />
+
 ## ✨ Features
 
 - **Dashboard:** Get an overview of your balance, monthly income, expenses, and savings.
